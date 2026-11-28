@@ -1630,5 +1630,13 @@
     "codeUrl": "https://github.com/studyloops37238/mediTrack",
     "githubUsername": "studyloops37238",
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
+  },
+  {
+    "recordId": "voltstimesamps-prebuiltpcplatform",
+    "projectName": "Prebuilt PC Platform",
+    "demoUrl": "https://findapc.org",
+    "codeUrl": "https://github.com/voltstimesamps/prebuilt-pc-platform/",
+    "githubUsername": "voltstimesamps",
+    "imageSrc": "/gallery/screenshots/prebuilt-pc-platform-cover.webp"
   }
 ]
