@@ -1630,5 +1630,13 @@
     "codeUrl": "https://github.com/studyloops37238/mediTrack",
     "githubUsername": "studyloops37238",
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
-  }
+  },
+  {
+  "recordId": "TechNinja-coder-TownlyApp",
+  "projectName": "Townly",
+  "demoUrl": "https://youtu.be/rq3_HvwHsjU?si=fdVD2apRBwvTJDik",
+  "codeUrl": "https://github.com/TechNinja-coder/TownlyApp",
+  "githubUsername": "TechNinja-coder",
+  "imageSrc": "public/gallery/screenshots/TechNinja-coder-TownlyApp.webp"
+}
 ]
