@@ -1630,5 +1630,13 @@
     "codeUrl": "https://github.com/studyloops37238/mediTrack",
     "githubUsername": "studyloops37238",
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
+  },
+  {
+    "recordId": "citadelofficial-citadel",
+    "projectName": "Citadel",
+    "demoUrl": "https://testflight.apple.com/join/W3wBbgWD",
+    "codeUrl": "https://github.com/citadelofficial/citadel",
+    "githubUsername": "citadelofficial",
+    "imageSrc": "/gallery/screenshots/citadelofficial-citadel.webp"
   }
 ]
