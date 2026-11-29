@@ -1630,5 +1630,13 @@
     "codeUrl": "https://github.com/studyloops37238/mediTrack",
     "githubUsername": "studyloops37238",
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
+  },
+  {
+    "recordId": "helix98-pantrygap",
+    "projectName": "PantryGap",
+    "demoUrl": "https://pantrygap-demo.pages.dev/",
+    "codeUrl": "https://github.com/helix98/pantrygap",
+    "githubUsername": "helix98",
+    "imageSrc": "/gallery/placeholder.svg"
   }
 ]
