@@ -1638,7 +1638,7 @@
     "codeUrl": "https://github.com/TheSalzu/Hotshot-OpenSource",
     "githubUsername": "TheSalzu",
     "imageSrc": "/gallery/screenshots/TheSalzu-hotshot.webp"
-  }, 
+  },
   {
     "recordId": "hipernit-wildfireready",
     "projectName": "WildfireReady",
@@ -1646,14 +1646,21 @@
     "codeUrl": "https://github.com/Hipernit/wildfireready",
     "githubUsername": "Hipernit",
     "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
-  }
   },
   {
-  "recordId": "lyonmathprep-repquest",
-  "projectName": "RepQuest",
-  "demoUrl": "https://lyonmathprep.github.io/repquest/",
-  "codeUrl": "https://github.com/LyonMathPrep/repquest",
-  "githubUsername": "LyonMathPrep",
-  "imageSrc": "/gallery/placeholder.svg"
-}
+    "recordId": "lyonmathprep-repquest",
+    "projectName": "RepQuest",
+    "demoUrl": "https://lyonmathprep.github.io/repquest/",
+    "codeUrl": "https://github.com/LyonMathPrep/repquest",
+    "githubUsername": "LyonMathPrep",
+    "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+    "recordId": "mattecolors-provide",
+    "projectName": "Provide",
+    "demoUrl": "https://provide-nc.org/",
+    "codeUrl": "https://github.com/mattecolors/provide",
+    "githubUsername": "mattecolors",
+    "imageSrc": "/gallery/screenshots/mattecolors-provide.webp"
+  }
 ]
