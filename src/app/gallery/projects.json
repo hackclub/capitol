@@ -1638,5 +1638,27 @@
     "codeUrl": "https://github.com/RudraBJoshi/elder-scam-checker",
     "githubUsername": "RudraBJoshi",
     "imageSrc": "/gallery/screenshots/RudraBJoshi-elder-scam-checker.webp"
+    "recordId": "TheSalzu-hotshot",
+    "projectName": "Hotshot",
+    "demoUrl": "https://www.roblox.com/games/104118534154255",
+    "codeUrl": "https://github.com/TheSalzu/Hotshot-OpenSource",
+    "githubUsername": "TheSalzu",
+    "imageSrc": "/gallery/screenshots/TheSalzu-hotshot.webp"
+  }, 
+  {
+    "recordId": "hipernit-wildfireready",
+    "projectName": "WildfireReady",
+    "demoUrl": "https://wildfireready.expo.app/",
+    "codeUrl": "https://github.com/Hipernit/wildfireready",
+    "githubUsername": "Hipernit",
+    "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
+  },
+  {
+  "recordId": "lyonmathprep-repquest",
+  "projectName": "RepQuest",
+  "demoUrl": "https://lyonmathprep.github.io/repquest/",
+  "codeUrl": "https://github.com/LyonMathPrep/repquest",
+  "githubUsername": "LyonMathPrep",
+  "imageSrc": "/gallery/placeholder.svg"
   }
 ]
