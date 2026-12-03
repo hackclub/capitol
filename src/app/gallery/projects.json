@@ -1632,6 +1632,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "TheBannanaToldMe-quantum-dice",
+    "projectName": "Quantum Dice",
+    "demoUrl": "https://quantum-dice-uqfeel88g6hwdrjpqkk82x.streamlit.app/",
+    "codeUrl": "https://github.com/TheBannanaToldMe/quantum-dice",
+    "githubUsername": "TheBannanaToldMe",
+    "imageSrc": "/gallery/screenshots/TheBannanaToldMe-quantum-dice.webp"
+   },  
+   {
     "recordId": "TheSalzu-hotshot",
     "projectName": "Hotshot",
     "demoUrl": "https://www.roblox.com/games/104118534154255",
@@ -1646,14 +1654,13 @@
     "codeUrl": "https://github.com/Hipernit/wildfireready",
     "githubUsername": "Hipernit",
     "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
-  }
   },
   {
-  "recordId": "lyonmathprep-repquest",
-  "projectName": "RepQuest",
-  "demoUrl": "https://lyonmathprep.github.io/repquest/",
-  "codeUrl": "https://github.com/LyonMathPrep/repquest",
-  "githubUsername": "LyonMathPrep",
-  "imageSrc": "/gallery/placeholder.svg"
-}
+    "recordId": "lyonmathprep-repquest",
+    "projectName": "RepQuest",
+    "demoUrl": "https://lyonmathprep.github.io/repquest/",
+    "codeUrl": "https://github.com/LyonMathPrep/repquest",
+    "githubUsername": "LyonMathPrep",
+    "imageSrc": "/gallery/placeholder.svg"
+  }
 ]
