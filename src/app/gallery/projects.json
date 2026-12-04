@@ -1632,6 +1632,13 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "rileybautista-moser",
+    "projectName": "MOSER: Modular Open Source Educational Robotics",
+    "demoUrl": "https://moserdesign.org",
+    "codeUrl": "https://github.com/MOSERDesignSystem",
+    "githubUsername": "RileyBautista",
+    "imageSrc": "/gallery/screenshots/rileybautista-moser.png"
+  }
     "recordId": "CloudedCoder189-research-mentor-finder",
     "projectName": "Research Mentor Finder",
     "demoUrl": "https://researchmentorfinder.org",
