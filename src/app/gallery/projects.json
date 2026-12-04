@@ -1646,7 +1646,6 @@
     "codeUrl": "https://github.com/Hipernit/wildfireready",
     "githubUsername": "Hipernit",
     "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
-  }
   },
   {
   "recordId": "lyonmathprep-repquest",
@@ -1655,5 +1654,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
+},
+{
+  "recordId": "JAIRWAYS-MigraineZone",
+  "projectName": "Migraine Zone",
+  "demoUrl": "https://migraine-zone.streamlit.app/",
+  "codeUrl": "https://github.com/JAIRWAYS/Migraine-Zone",
+  "githubUsername": "JAIRWAYS",
+  "imageSrc": "/gallery/screenshots/Migraine Zone_ Brain’s Early Warning.webp"
 }
 ]
