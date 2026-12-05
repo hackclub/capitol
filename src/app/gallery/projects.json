@@ -1647,6 +1647,7 @@
     "githubUsername": "robot3-track",
     "imageSrc": "/gallery/placeholder.svg"
   },
+  {
     "recordId": "TheSalzu-hotshot",
     "projectName": "Hotshot",
     "demoUrl": "https://www.roblox.com/games/104118534154255",
@@ -1669,5 +1670,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
-}
+},
+  {
+    "recordId": "5riniva5-usa-weather-tracker",
+    "projectName": "USA Weather Tracker",
+    "demoUrl": "https://github.com/5riniva5/usa-weather-tracker",
+    "codeUrl": "https://github.com/5riniva5/usa-weather-tracker",
+    "githubUsername": "5riniva5",
+    "imageSrc": "/gallery/placeholder.svg"
+  }
 ]
