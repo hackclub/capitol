@@ -1647,6 +1647,7 @@
     "githubUsername": "robot3-track",
     "imageSrc": "/gallery/placeholder.svg"
   },
+  {
     "recordId": "TheSalzu-hotshot",
     "projectName": "Hotshot",
     "demoUrl": "https://www.roblox.com/games/104118534154255",
@@ -1669,5 +1670,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
-}
+},
+  {
+    "recordId": "lordish2-tasle",
+    "projectName": "Tasle",
+    "demoUrl": "https://tasle-lordish2.tasle-host-9-ga7t.workers.dev/",
+    "codeUrl": "https://github.com/LORDish2/tasle",
+    "githubUsername": "LORDish2",
+    "imageSrc": "/gallery/screenshots/lordish2-tasle.jpg"
+  }
 ]
