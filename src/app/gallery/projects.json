@@ -1669,5 +1669,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
+},
+  {
+  "recordId": "aarohan-b-careercoach",
+  "projectName": "CareerCoach",
+  "demoUrl": "https://www.trycareercoach.com",
+  "codeUrl": "https://github.com/Aarohan-B/careercoach",
+  "githubUsername": "Aarohan-B",
+  "imageSrc": "/gallery/placeholder.svg"
 }
 ]
