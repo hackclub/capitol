@@ -1669,5 +1669,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
+},
+{
+  "recordId": "EmberAlert-emberalert",
+  "projectName": "EmberAlert",
+  "demoUrl": "https://emberalert.app",
+  "codeUrl": "https://github.com/EmberAlert/emberalert",
+  "githubUsername": "EmberAlert",
+  "imageSrc": "/gallery/placeholder.svg"
 }
 ]
