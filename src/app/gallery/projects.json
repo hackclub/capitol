@@ -1647,6 +1647,7 @@
     "githubUsername": "robot3-track",
     "imageSrc": "/gallery/placeholder.svg"
   },
+  {
     "recordId": "TheSalzu-hotshot",
     "projectName": "Hotshot",
     "demoUrl": "https://www.roblox.com/games/104118534154255",
@@ -1669,5 +1670,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
-}
+  },
+  { 
+  "recordId": "tiki1706-carb-ulator", 
+  "projectName": "carb-ulator", 
+  "demoUrl": "https://github.com/tiki1706/Carb-ulator/blob/main/README.md", 
+  "codeUrl": "https://github.com/tiki1706/Carb-ulator", 
+  "githubUsername": "tiki1706", 
+  "imageSrc": "/gallery/placeholder.svg" 
+  }
 ]
