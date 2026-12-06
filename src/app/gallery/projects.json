@@ -1647,6 +1647,7 @@
     "githubUsername": "robot3-track",
     "imageSrc": "/gallery/placeholder.svg"
   },
+  {
     "recordId": "TheSalzu-hotshot",
     "projectName": "Hotshot",
     "demoUrl": "https://www.roblox.com/games/104118534154255",
@@ -1669,5 +1670,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
-}
+  },
+  {
+    "recordId": "recfUI3V8NYVGSU0U",
+    "projectName": "KinetIQ",
+    "demoUrl": "https://youtu.be/bMG-mmWeG9I",
+    "codeUrl": "https://github.com/Alex-Phu/KinetIQ",
+    "githubUsername": "Alex-Phu",
+    "imageSrc": "/gallery/screenshots/kinetiq.webp"
+  }
 ]
