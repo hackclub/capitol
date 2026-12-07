@@ -1709,7 +1709,7 @@
     "projectName": "FocusWeaver",
     "demoUrl": "https://github.com/PeterBohan/FocusWeaver/releases/tag/v1.0.0",
     "codeUrl": "https://github.com/PeterBohan/FocusWeaver",
-    "githubUsername": "PeterBohan",
+    "githubUsername": "PeterBohan"
   },
   {
     "recordId": "b1j2754-polaris",
@@ -1764,7 +1764,7 @@
     "projectName": "HackProof",
     "demoUrl": "https://hackproof-tau.vercel.app/",
     "codeUrl": "https://github.com/snog1105/Cybersecurity-Educational-Website",
-    "githubUsername": "snog1105",
+    "githubUsername": "snog1105"
   },
   {
     "recordId": "sadiehertzig-facade",
@@ -1884,7 +1884,7 @@
     "demoUrl": "https://www.youtube.com/watch?v=HTSukJsmGYg", 
     "codeUrl": "https://github.com/daveneuroresearch-del/MotorMind", 
     "githubUsername": "daveneuroresearch-del", 
-    "imageSrc": "/gallery/placeholder.svg",
+    "imageSrc": "/gallery/placeholder.svg"
   },
   {
     "recordId": "jasperwchen-domapus",
@@ -2069,5 +2069,13 @@
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+    "recordId": "alextheradu-evacsim",
+    "projectName": "EvacSim",
+    "demoUrl": "https://evacsim.alexradu.app/",
+    "codeUrl": "https://github.com/K-man1/evacsim",
+    "githubUsername": "alextheradu",
+    "imageSrc": "/gallery/screenshots/alextheradu-evacsim.jpg"
   }
 ]
