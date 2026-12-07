@@ -1653,7 +1653,7 @@
     "codeUrl": "https://github.com/TheSalzu/Hotshot-OpenSource",
     "githubUsername": "TheSalzu",
     "imageSrc": "/gallery/screenshots/TheSalzu-hotshot.webp"
-  }, 
+  },
   {
     "recordId": "hipernit-wildfireready",
     "projectName": "WildfireReady",
@@ -1669,5 +1669,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
+},
+{
+  "recordId": "soosoh-studycircle",
+  "projectName": "Study Circle",
+  "demoUrl": "https://studycircle-kappa.vercel.app",
+  "codeUrl": "https://github.com/soosoh/OpenCircle",
+  "githubUsername": "soosoh",
+  "imageSrc": "gallery/screenshots/soosoh-studycircle.png"
 }
 ]
