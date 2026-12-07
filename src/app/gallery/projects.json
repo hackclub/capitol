@@ -1684,5 +1684,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
+},
+  {
+  "recordId": "inline1729-Poker-Brain",
+  "projectName": "Poker-Brain",
+  "demoUrl": "https://www.youtube.com/watch?v=joOV74H50rE",
+  "codeUrl": "https://github.com/inline1729/Poker-Brain",
+  "githubUsername": "Inline1729",
+  "imageSrc": "/gallery/placeholder.svg"
 }
 ]
