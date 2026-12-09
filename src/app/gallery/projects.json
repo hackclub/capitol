@@ -1670,13 +1670,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
-  }
+  },
   {
   "recordId": "tallguymh-notecoach",
   "projectName": "NoteCoach",
   "demoUrl": "https://docs.google.com/document/d/1vkCoDkbJl4GIsg9nCLOUJqOJRV1w6euWhL1D4M91O08/edit?usp=sharing",
   "codeUrl": "https://github.com/tallguymh/notecoach",
   "githubUsername": "tallguymh",
-  "imageSrc": "/gallery/notecoach.png"
-  },
+  "imageSrc": "/gallery/screenshots/notecoach.png"
+  }
 ]
