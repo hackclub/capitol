@@ -2173,5 +2173,13 @@
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+    "recordId": "rohanramineni-bit-balanceu",
+    "projectName": "BalanceU",
+    "demoUrl": "https://balanceu-pi.vercel.app",
+    "codeUrl": "https://github.com/rohanramineni-bit/balanceu",
+    "githubUsername": "rohanramineni-bit",
+    "imageSrc": "/gallery/screenshots/rohanramineni-bit-balanceu.webp"
   }
 ]
