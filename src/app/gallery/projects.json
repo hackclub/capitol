@@ -2167,11 +2167,19 @@
     "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
   },
   {
-    "recordId": "lyonmathprep-repquest",
-    "projectName": "RepQuest",
-    "demoUrl": "https://lyonmathprep.github.io/repquest/",
-    "codeUrl": "https://github.com/LyonMathPrep/repquest",
-    "githubUsername": "LyonMathPrep",
-    "imageSrc": "/gallery/placeholder.svg"
-  }
+  "recordId": "lyonmathprep-repquest",
+  "projectName": "RepQuest",
+  "demoUrl": "https://lyonmathprep.github.io/repquest/",
+  "codeUrl": "https://github.com/LyonMathPrep/repquest",
+  "githubUsername": "LyonMathPrep",
+  "imageSrc": "/gallery/placeholder.svg"
+},
+{
+  "recordId": "hannacyber-thrive-app",
+  "projectName": "THRIVE - Caffeine & Sleep Tracker",
+  "demoUrl": "https://apps.apple.com/us/app/thrive-caffeine-tracker/id6805726388",
+  "codeUrl": "https://github.com/hannacyber/thrive-app",
+  "githubUsername": "hannacyber",
+  "imageSrc": "/gallery/screenshots/thrive-caffeine-tracker.webp"
+}
 ]
