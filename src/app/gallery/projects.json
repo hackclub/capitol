@@ -2235,5 +2235,14 @@
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
-  }
+  },
+    {
+  "recordId": "TejusBhasin-sus-or-bus",
+  "projectName": "Sus Or Bus",
+  "demoUrl": "https://susorbus.vercel.app",
+  "codeUrl": "https://github.com/TejusBhasin/SusOrBus-algo-c",
+  "githubUsername": "TejusBhasin",
+  "imageSrc": "/gallery/screenshots/susorbusfinal.webp"
+}
+
 ]
