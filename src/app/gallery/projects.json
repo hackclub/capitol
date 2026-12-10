@@ -2173,5 +2173,13 @@
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+    "recordId": "scgon-tabla-beat-sequencer",
+    "projectName": "Tabla Beat Sequencer",
+    "demoUrl": "https://tabla-sequencer.pages.dev",
+    "codeUrl": "https://github.com/scgon/tabla-beat-sequencer",
+    "githubUsername": "scgon",
+    "imageSrc": "/gallery/placeholder.svg"
   }
 ]
