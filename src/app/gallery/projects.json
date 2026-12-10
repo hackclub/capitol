@@ -2235,5 +2235,13 @@
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+    "recordId": "saikarthik17-cricket-firstfunds",
+    "projectName": "FirstFunds",
+    "demoUrl": "https://money-skills-lab.streamlit.app/",
+    "codeUrl": "https://github.com/saikarthik17-cricket/FirstFunds",
+    "githubUsername": "saikarthik17-cricket",
+    "imageSrc": "/gallery/placeholder.svg"
   }
 ]
