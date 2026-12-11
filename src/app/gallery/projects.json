@@ -2235,5 +2235,13 @@
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
-  }
+  },
+  {
+  "recordId": "Sammy23306-Kuchipudi",
+  "projectName": "Nritya Hasta for Kuchipudi",
+  "demoUrl": "https://kuchipudi-mudras.streamlit.app/",
+  "codeUrl": "https://github.com/Sammy23306/Kuchipudi-mudras",
+  "githubUsername": "Sammy23306",
+  "imageSrc": "/gallery/screenshots/Sammy23306-Kuchipudi-App.jpg"
+}  
 ]
