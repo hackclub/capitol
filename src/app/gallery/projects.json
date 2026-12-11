@@ -2235,5 +2235,13 @@
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+    "recordId": "rubberjoe-serviceherolink",
+    "projectName": "ServiceHeroLink",
+    "demoUrl": "https://volunteermatch-mbnl.onrender.com",
+    "codeUrl": "https://github.com/rubberjoe/ServiceHeroLink-CAC",
+    "githubUsername": "rubberjoe",
+    "imageSrc": "/gallery/screenshots/rubberjoe-serviceherolink.webp"
   }
 ]
