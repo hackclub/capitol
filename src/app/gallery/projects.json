@@ -1,4 +1,21 @@
 [
+    {
+    "recordId": "zvythrox67-citeverity",
+    "projectName": "CiteVerity",
+    "demoUrl": "https://citeverity.netlify.app/",
+    "codeUrl": "https://github.com/zvythrox67/CiteVerity",
+    "githubUsername": "zvythrox67",
+    "imageSrc": "/gallery/screenshots/zvythrox67-citeverity.webp"
+  },
+
+  {
+   "recordId": "<Philipe-Pajishvili>-<Lumen-Website>",
+    "projectName": "Lumen",
+    "demoUrl": "philipe-pajishvili.github.io/Lumen-Website/",
+    "codeUrl": "https://github.com/Philipe-Pajishvili/Lumen-Website",
+    "githubUsername": "Philipe-Pajishvili",
+    "imageSrc": "/gallery/screenshots/Lumenfavicon.webp"
+  },
   {
     "recordId": "recZPTctXUSGFWmLF",
     "projectName": "Sobersteps",
@@ -6,6 +23,14 @@
     "codeUrl": "https://github.com/soberstepsofficial/sobersteps",
     "githubUsername": "soberstepsofficial",
     "imageSrc": "/gallery/screenshots/recZPTctXUSGFWmLF.webp"
+  },
+  {
+    "recordId": "PurpleSummit-DoFresh",
+    "projectName": "DoFresh",
+    "demoUrl": "dofresh.vercel.app",
+    "codeUrl": "https://github.com/PurpleSummit/DoFresh",
+    "githubUsername": "PurpleSummit",
+    "imageSrc": "/gallery/screenshots/PurpleSummit-DoFresh.webp"
   },
   {
     "recordId": "recVv2u22LmpHp9Fv",
