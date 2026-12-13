@@ -2235,5 +2235,15 @@
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
-  }
-]
+  },
+{ 
+    "recordId": "byscreamice-goldfinch",
+    "projectName": "Goldfinch",
+    "demoUrl": "https://jhsvolunteering.onrender.com",
+    "codeUrl": "https://github.com/byscreamice/JHSVolunteering",
+    "githubUsername": "byscreamice",
+    "imageSrc": "/gallery/screenshots/byscreamice-goldfinch.webp"
+}
+    
+    
+
