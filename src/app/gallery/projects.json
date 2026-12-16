@@ -2235,5 +2235,13 @@
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
+  },
+{
+    "recordId": "corruptionyt101-lab-the-chat-apper",
+    "projectName": "The Chat Apper",
+    "demoUrl": "https://thechatapper.onrender.com/",
+    "codeUrl": "https://github.com/cpplguy/The-Chat-Apper",
+    "githubUsername": "corruptionyt101-lab",
+    "imageSrc": "/gallery/placeholder.svg"
   }
 ]
