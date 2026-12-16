@@ -2223,6 +2223,14 @@
   "imageSrc": "/gallery/placeholder.svg"
   },
   {
+  "recordId": "JAIRWAYS-MigraineZone",
+  "projectName": "Migraine Zone",
+  "demoUrl": "https://migraine-zone.streamlit.app/",
+  "codeUrl": "https://github.com/JAIRWAYS/Migraine-Zone",
+  "githubUsername": "JAIRWAYS",
+  "imageSrc": "/gallery/screenshots/Migraine Zone_ Brain’s Early Warning.webp"
+  },
+  {
     "recordId": "abhigyankumarpathak-focus",
     "projectName": "Focus",
     "demoUrl": "https://focus-web-1zap.onrender.com/",
