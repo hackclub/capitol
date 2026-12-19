@@ -1750,7 +1750,7 @@
     "demoUrl": "https://github.com/guptaronav/Sideline/releases/tag/v0.1.0",
     "codeUrl": "https://github.com/guptaronav/Sideline",
     "githubUsername": "guptaronav",
-    "imageSrc": "/gallery/screenshots/guptaronav-sideline.webp"/
+    "imageSrc": "/gallery/screenshots/guptaronav-sideline.webp"
   },
   {
     "recordId": "Ethan-Explorer-Inkwell-AI",
@@ -1759,7 +1759,6 @@
     "codeUrl": "https://github.com/Ethan-Explorer/Ethan-Cheng-Congressional-App-Challenge-Inkwell-AI",
     "githubUsername": "Ethan-Explorer",
     "imageSrc": "/gallery/screenshots/Ethan-Explorer-Inkwell-AI.webp"
-    "recordId": "techiebirb-forkcast",
   },
   {
     "projectName": "Forkcast",
@@ -1861,7 +1860,7 @@
     "projectName": "FocusWeaver",
     "demoUrl": "https://github.com/PeterBohan/FocusWeaver/releases/tag/v1.0.0",
     "codeUrl": "https://github.com/PeterBohan/FocusWeaver",
-    "githubUsername": "PeterBohan",
+    "githubUsername": "PeterBohan"
   },
   {
     "recordId": "b1j2754-polaris",
@@ -1916,7 +1915,7 @@
     "projectName": "HackProof",
     "demoUrl": "https://hackproof-tau.vercel.app/",
     "codeUrl": "https://github.com/snog1105/Cybersecurity-Educational-Website",
-    "githubUsername": "snog1105",
+    "githubUsername": "snog1105"
   },
   {
     "recordId": "sadiehertzig-facade",
@@ -2036,7 +2035,7 @@
     "demoUrl": "https://www.youtube.com/watch?v=HTSukJsmGYg", 
     "codeUrl": "https://github.com/daveneuroresearch-del/MotorMind", 
     "githubUsername": "daveneuroresearch-del", 
-    "imageSrc": "/gallery/placeholder.svg",
+    "imageSrc": "/gallery/placeholder.svg"
   },
   {
     "recordId": "jasperwchen-domapus",
@@ -2228,12 +2227,20 @@
     "demoUrl": "https://focus-web-1zap.onrender.com/",
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
-    "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+    "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp",
     "recordId": "lyonmathprep-repquest",
     "projectName": "RepQuest",
     "demoUrl": "https://lyonmathprep.github.io/repquest/",
     "codeUrl": "https://github.com/LyonMathPrep/repquest",
     "githubUsername": "LyonMathPrep",
     "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+  "recordId": "Preston-code1-mental-math-lab",
+  "projectName": "Mental Math Lab",
+  "demoUrl": "https://preston-code1.github.io/MentalMathLab/",
+  "codeUrl": "https://github.com/Preston-code1/MentalMathLab",
+  "githubUsername": "Preston-code1",
+  "imageSrc": "/gallery/screenshots/Preston-code1-mental-math-lab.webp"
   }
 ]
