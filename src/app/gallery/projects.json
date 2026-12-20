@@ -2229,11 +2229,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
-    "recordId": "lyonmathprep-repquest",
-    "projectName": "RepQuest",
-    "demoUrl": "https://lyonmathprep.github.io/repquest/",
-    "codeUrl": "https://github.com/LyonMathPrep/repquest",
-    "githubUsername": "LyonMathPrep",
+},
+    {
+    "recordId": "firewolf67045-glint-smart-tracker",
+    "projectName": "Glint Smart Tracker",
+    "demoUrl": "https://glintsmarttracker-tyza.vercel.app/",
+    "codeUrl": "https://github.com/firewolf67045/glintsmarttracker",
+    "githubUsername": "firewolf67045",
     "imageSrc": "/gallery/placeholder.svg"
-  }
+    }
 ]
