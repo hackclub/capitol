@@ -2229,5 +2229,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+    "recordId": "jrchagani-blip-openhand",
+    "projectName": "Openhand",
+    "demoUrl": "https://jrchagani-blip.github.io/openhand/app/",
+    "codeUrl": "https://github.com/jrchagani-blip/openhand",
+    "githubUsername": "jrchagani-blip",
+    "imageSrc": "/gallery/screenshots/jrchagani-blip-openhand.webp"
   }
 ]
