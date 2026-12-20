@@ -1750,7 +1750,7 @@
     "demoUrl": "https://github.com/guptaronav/Sideline/releases/tag/v0.1.0",
     "codeUrl": "https://github.com/guptaronav/Sideline",
     "githubUsername": "guptaronav",
-    "imageSrc": "/gallery/screenshots/guptaronav-sideline.webp"/
+    "imageSrc": "/gallery/screenshots/guptaronav-sideline.webp"
   },
   {
     "recordId": "Ethan-Explorer-Inkwell-AI",
@@ -1759,9 +1759,9 @@
     "codeUrl": "https://github.com/Ethan-Explorer/Ethan-Cheng-Congressional-App-Challenge-Inkwell-AI",
     "githubUsername": "Ethan-Explorer",
     "imageSrc": "/gallery/screenshots/Ethan-Explorer-Inkwell-AI.webp"
-    "recordId": "techiebirb-forkcast",
   },
   {
+    "recordId": "techiebirb-forkcast",
     "projectName": "Forkcast",
     "demoUrl": "https://github.com/techiebirb/Forkcast/releases/latest",
     "codeUrl": "https://github.com/techiebirb/Forkcast",
@@ -1861,7 +1861,7 @@
     "projectName": "FocusWeaver",
     "demoUrl": "https://github.com/PeterBohan/FocusWeaver/releases/tag/v1.0.0",
     "codeUrl": "https://github.com/PeterBohan/FocusWeaver",
-    "githubUsername": "PeterBohan",
+    "githubUsername": "PeterBohan"
   },
   {
     "recordId": "b1j2754-polaris",
@@ -1916,7 +1916,7 @@
     "projectName": "HackProof",
     "demoUrl": "https://hackproof-tau.vercel.app/",
     "codeUrl": "https://github.com/snog1105/Cybersecurity-Educational-Website",
-    "githubUsername": "snog1105",
+    "githubUsername": "snog1105"
   },
   {
     "recordId": "sadiehertzig-facade",
@@ -2036,7 +2036,7 @@
     "demoUrl": "https://www.youtube.com/watch?v=HTSukJsmGYg", 
     "codeUrl": "https://github.com/daveneuroresearch-del/MotorMind", 
     "githubUsername": "daveneuroresearch-del", 
-    "imageSrc": "/gallery/placeholder.svg",
+    "imageSrc": "/gallery/placeholder.svg"
   },
   {
     "recordId": "jasperwchen-domapus",
@@ -2229,11 +2229,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
-    "recordId": "lyonmathprep-repquest",
-    "projectName": "RepQuest",
-    "demoUrl": "https://lyonmathprep.github.io/repquest/",
-    "codeUrl": "https://github.com/LyonMathPrep/repquest",
-    "githubUsername": "LyonMathPrep",
-    "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+    "recordId": "jrchagani-blip-openhand",
+    "projectName": "Openhand",
+    "demoUrl": "https://jrchagani-blip.github.io/openhand/app/",
+    "codeUrl": "https://github.com/jrchagani-blip/openhand",
+    "githubUsername": "jrchagani-blip",
+    "imageSrc": "/gallery/screenshots/jrchagani-blip-openhand.webp"
   }
 ]
