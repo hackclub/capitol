@@ -2229,5 +2229,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+    "recordId": "vedantarrola-LearnCancer",
+    "projectName": "LearnCancer",
+    "demoUrl": "https://www.youtube.com/watch?v=Xg8rcjea29g",
+    "codeUrl": "https://github.com/vedantarrola/LearnCancer",
+    "githubUsername": "vedantarrola",
+    "imageSrc": "/gallery/screenshots/vedantarrola-LearnCancer.webp"
   }
 ]
