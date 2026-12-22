@@ -2229,5 +2229,12 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+    "recordId": "vibamohan-plainly",
+    "projectName": "Plainly",
+    "codeUrl":"https://github.com/vibamohan/plainly-android", 
+    "githubUsername":"vibamohan",
+    "imageSrc":"/gallery/screenshots/vibamohan-plainly.jpg"
   }
 ]
