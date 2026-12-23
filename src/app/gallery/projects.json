@@ -7,7 +7,6 @@
     "githubUsername": "zvythrox67",
     "imageSrc": "/gallery/screenshots/zvythrox67-citeverity.webp"
   },
-
   {
     "recordId": "<Philipe-Pajishvili>-<Lumen-Website>",
     "projectName": "Lumen",
@@ -2229,5 +2228,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+    "recordId": "norawu23-civic",
+    "projectName": "CIVIC",
+    "demoUrl": "https://civic-app-three.vercel.app/",
+    "codeUrl": "https://github.com/norawu23/CIVIC",
+    "githubUsername": "norawu23",
+    "imageSrc": "/gallery/screenshots/norawu23-civic.webp"
   }
 ]
