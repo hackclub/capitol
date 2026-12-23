@@ -2230,4 +2230,13 @@
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
   }
+  ,
+  {
+    "recordId": "Mathisdabest-panguide3d",
+    "projectName": "PanGuide3D",
+    "demoUrl": "https://huggingface.co/spaces/ilmuuu81/panguide3d",
+    "codeUrl": "https://github.com/Mathisdabest/PanGuide3DWebApp",
+    "githubUsername": "Mathisdabest",
+    "imageSrc": "/gallery/placeholder.svg"
+  }
 ]
