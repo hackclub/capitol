@@ -7,7 +7,6 @@
     "githubUsername": "zvythrox67",
     "imageSrc": "/gallery/screenshots/zvythrox67-citeverity.webp"
   },
-
   {
     "recordId": "<Philipe-Pajishvili>-<Lumen-Website>",
     "projectName": "Lumen",
@@ -2229,5 +2228,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+    "recordId": "defnotafunction-StudentIntelligence",
+    "projectName": "Student Intelligence",
+    "demoUrl": "https://captivity-crystal-trophy.ngrok-free.dev/",
+    "codeUrl": "https://github.com/defnotafunction/Student-Intelligence",
+    "githubUsername": "defnotafunction",
+    "imageSrc": "/gallery/screenshots/defnotafunction-StudentIntelligence.webp"
   }
 ]
