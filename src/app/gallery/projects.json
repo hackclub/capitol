@@ -2229,5 +2229,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+    "recordId": "maxmocarski-bookbridge",
+    "projectName": "BookBridge",
+    "demoUrl": "https://guzdekai.tailf6698c.ts.net:8443/",
+    "codeUrl": "https://github.com/maxmocarski/Book-Scanner",
+    "githubUsername": "maxmocarski",
+    "imageSrc": "/gallery/placeholder.svg"
   }
 ]
