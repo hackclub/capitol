@@ -2229,5 +2229,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+    "recordId": "adrianqu-chessics",
+    "projectName": "Chessics",
+    "demoUrl": "https://chessics.com",
+    "codeUrl": "https://github.com/chessics/chessics",
+    "githubUsername": "adrianqu",
+    "imageSrc": "/gallery/screenshots/adrianqu-chessics.webp"
   }
 ]
