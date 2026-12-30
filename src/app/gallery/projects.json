@@ -1,5 +1,13 @@
 [
   {
+    "recordId": "LeopardButtersStotch-sppd-cyborg-tower-simulator",
+    "projectName": "SPPD Cyborg Tower Simulator",
+    "demoUrl": "https://github.com/LeopardButtersStotch/SPPDCTS",
+    "codeUrl": "https://github.com/LeopardButtersStotch/SPPDCTS",
+    "githubUsername": "LeopardButtersStotch",
+    "imageSrc": "/gallery/screenshots/image.png"
+  },
+  {
     "recordId": "zvythrox67-citeverity",
     "projectName": "CiteVerity",
     "demoUrl": "https://citeverity.netlify.app/",
