@@ -2229,5 +2229,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+    "recordId": "moser-design-system",
+    "projectName": "MOSER Design System",
+    "demoUrl": "https://moserdesign.org/",
+    "codeUrl": "https://github.com/MOSERDesignSystem/moserdesign.org",
+    "githubUsername": "RileyBautista",
+    "imageSrc": "/gallery/screenshots/moser-design-system.webp"
   }
 ]
