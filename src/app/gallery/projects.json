@@ -2229,5 +2229,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
-  }
+  },
+  {
+  "recordId": "starkrogers-doorway",
+  "projectName": "Doorway",
+  "demoUrl": "https://starkrogers.github.io/Doorway/",
+  "codeUrl": "https://github.com/starkrogers/Doorway",
+  "githubUsername": "starkrogers",
+  "imageSrc": "/gallery/placeholder.svg"
+}
 ]
