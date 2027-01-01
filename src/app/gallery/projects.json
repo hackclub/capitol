@@ -2229,5 +2229,13 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+    "recordId": "saswathj15-tech-patient-pilot",
+    "projectName": "Patient Pilot",
+    "demoUrl": "https://patient-pilot-2nv0.onrender.com/",
+   "codeUrl": "https://github.com/saswathj15-tech/patient-pilot-open-source",
+    "githubUsername": "saswathj15-tech",
+    "imageSrc": "/gallery/placeholder.svg"
   }
 ]
