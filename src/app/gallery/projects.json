@@ -1657,6 +1657,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "nomadictuba2005-breeze",
+    "projectName": "Breeze",
+    "demoUrl": "https://nomadictuba2005.github.io",
+    "codeUrl": "https://github.com/nomadictuba2005/nomadictuba2005.github.io",
+    "githubUsername": "nomadictuba2005",
+    "imageSrc": "/gallery/screenshots/nomadictuba2005-breeze.webp"
+  },
+  {
     "recordId": "shloktripathi123-civiclens",
     "projectName": "Civic Lens",
     "demoUrl": "https://civic-lens-web.reachshlok.workers.dev",
