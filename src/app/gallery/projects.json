@@ -2229,5 +2229,14 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
+  },
+  {
+  "recordId": "rddhima-b-law-of-signs",        
+  "projectName": "Law of Signs",     
+  "demoUrl": "https://rddhima-b.github.io/law-of-signs/index.html",
+  "codeUrl": "https://github.com/rddhima-b/law-of-signs",     
+  "githubUsername": "rddhima-b",      
+  "imageSrc": "/gallery/screenshots/los.png"                             
   }
 ]
+
